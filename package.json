@@ -1,0 +1,29 @@
+{
+  "name": "@alicehore91-glitch/meet-tomorrow-ai",
+  "version": "0.1.0",
+  "description": "Compare public ChatGPT plan prices from Meet Tomorrow AI via read-only stdio tools.",
+  "mcpName": "io.github.alicehore91-glitch/meet-tomorrow-ai",
+  "homepage": "https://meettomorrowai.com/skill",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alicehore91-glitch/meet-tomorrow-ai.git"
+  },
+  "bin": {
+    "meet-tomorrow-prices": "./bin/mt.mjs"
+  },
+  "files": [
+    "bin",
+    "core",
+    "adapters",
+    "skills",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

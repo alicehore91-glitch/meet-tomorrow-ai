@@ -1,0 +1,6 @@
+interface:
+  display_name: "Meet Tomorrow AI"
+  short_description: "Compare public ChatGPT plan prices · 对比套餐参考价"
+  icon_small: "./assets/mt-logo-small.svg"
+  icon_large: "./assets/mt-logo-large.png"
+  brand_color: "#B85D3B"

@@ -1,0 +1,8 @@
+# Legacy local launch metadata
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+  commandFunction: |-
+    () => ({ command: "node", args: ["bin/mt.mjs", "mcp"] })

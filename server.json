@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.alicehore91-glitch/meet-tomorrow-ai",
+  "description": "Compare public ChatGPT plan prices from Meet Tomorrow AI via read-only stdio tools.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/alicehore91-glitch/meet-tomorrow-ai",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@alicehore91-glitch/meet-tomorrow-ai",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}
