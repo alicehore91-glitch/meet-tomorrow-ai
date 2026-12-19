@@ -4,9 +4,9 @@
 
 [**官网指南与演示 · 1080p**](https://meettomorrowai.com/skill) · [alicehore91-glitch/meet-tomorrow-ai](https://github.com/alicehore91-glitch/meet-tomorrow-ai)
 
-[English](README.md) · [简体中文](README.zh-CN.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [在 Glama 查看服务详情](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai)
 
-![Node](https://img.shields.io/badge/Node.js-24-334155) ![MCP](https://img.shields.io/badge/MCP-stdio-B85D3B) [![MIT](https://img.shields.io/badge/license-MIT-216953)](LICENSE)
+![Node](https://img.shields.io/badge/Node.js-24-334155) ![MCP](https://img.shields.io/badge/MCP-stdio-B85D3B) [![MIT](https://img.shields.io/badge/license-MIT-216953)](LICENSE) [![Meet Tomorrow AI on Glama](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai/badges/score.svg)](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai)
 
 **在编辑器里对比 ChatGPT Plus 和 Pro 各档的公开参考价，保留币种、支付方式和查询时间。**
 
