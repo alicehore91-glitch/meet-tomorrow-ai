@@ -1,71 +1,140 @@
-<img src="skills/meet-tomorrow-ai/assets/mt-logo-large.png" width="64" alt="Meet Tomorrow AI">
-
-# Meet Tomorrow AI · Plan comparison
-
-[**Guide and demo · 1080p**](https://meettomorrowai.com/skill) · [alicehore91-glitch/meet-tomorrow-ai](https://github.com/alicehore91-glitch/meet-tomorrow-ai)
+# 遇见明天 AI / Meet Tomorrow AI · ChatGPT plan comparison
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [View the server on Glama](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai)
 
 ![Node](https://img.shields.io/badge/Node.js-24-334155) ![MCP](https://img.shields.io/badge/MCP-stdio-B85D3B) [![MIT](https://img.shields.io/badge/license-MIT-216953)](LICENSE) [![Meet Tomorrow AI on Glama](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai/badges/score.svg)](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai)
 
-**Compare public ChatGPT Plus and Pro offers inside your editor, with currencies, payment methods and a timestamp for each lookup.**
+[官方优惠码 MT01 / Promo code MT01](https://meettomorrowai.com/r/MT01)
 
-This independent Meet Tomorrow AI client reads the public catalog. The video shows the broader product. This edition requires no login, sends no account credentials and cannot place orders.
+Pro 50x 支持支付宝 / USDT（以结账页当下开放渠道为准）。查价结果未计入优惠。
 
-## Install from source
+Pro 50x supports Alipay / USDT, subject to availability at checkout. Display prices exclude discounts.
 
-Use Node.js 24 in a reviewed checkout. Run one line from its root and keep the directory in place.
+**遇见明天 AI / Meet Tomorrow AI** 提供 ChatGPT Plus / Pro 5x / 20x / 50x 实时查价，按支付宝与 USDT 渠道查看在售套餐参考价。
+在编辑器或终端即可查询，无需登录。可用档位和渠道以当次结果为准，查询不锁价。
+[官网 https://meettomorrowai.com](https://meettomorrowai.com) · [直达中文说明](#zh-cn)
 
-~~~sh
+[Glama listing and tool schema](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai) · [Security](https://github.com/alicehore91-glitch/meet-tomorrow-ai/blob/main/SECURITY.md) · [MIT](https://github.com/alicehore91-glitch/meet-tomorrow-ai/blob/main/LICENSE) · [Chinese guide](#zh-cn)
+
+## What it does
+
+**Compare ChatGPT Plus and Pro offers by payment method, currency and lookup time.** Ask your coding assistant, call one local MCP tool or use the CLI. The same public catalog powers all three.
+
+> Which Pro tiers are listed today? Group them by currency, show the lookup time and flag any gaps.
+
+Meet Tomorrow AI is an independent service. The catalog shows indicative prices from Meet Tomorrow AI. This edition is read-only. It cannot check an account, lock a price, take payment or issue a refund.
+
+| Field | Meaning |
+| --- | --- |
+| Tool | `list_offers` over local stdio |
+| Input | `{}` for all listings, or optional `plan` and `pay` filters |
+| Plans | `plus`, `pro-5x`, `pro-20x`, `pro-50x` when listed |
+| Payment filters | `alipay` or `usdt` |
+| Result | `offers`, `observedAt` in Unix milliseconds and `partial` on a successful lookup |
+
+## Quick install
+
+Use Node.js 20 or later. Run from a reviewed copy of [the public repository](https://github.com/alicehore91-glitch/meet-tomorrow-ai). Keep that folder in place. There are no runtime dependencies.
+
+**macOS / Linux**
+
+```sh
 npm install --global . --offline --ignore-scripts --no-audit --no-fund
-~~~
+meet-tomorrow-prices --help
+meet-tomorrow-prices prices --json
+```
 
-Check <code>meet-tomorrow-prices --help</code> offline. Run <code>meet-tomorrow-prices prices --json</code> for a live lookup. To skip installation, use <code>node bin/mt.mjs prices --json</code>.
+**Windows PowerShell**
 
-## Ask in your editor
+```powershell
+npm.cmd install --global . --offline --ignore-scripts --no-audit --no-fund
+meet-tomorrow-prices.cmd --help
+meet-tomorrow-prices.cmd prices --json
+```
 
-Copy the [Skill folder](skills/meet-tomorrow-ai) into your host's skills directory, keeping its name. Use .agents/skills in a Codex project or .claude/skills in a Claude Code project. Reload skills and make sure the command is on the host's PATH.
+For a single lookup without installation, run `node bin/mt.mjs prices --json` in the project root. Help and tool discovery work offline. A price lookup connects to the catalog.
 
-| Host | Try asking | Access |
-| --- | --- | --- |
-| Codex | @Meet Tomorrow AI Compare Plus and Pro offers | Select the skill via @ where supported or the skills menu. Allow command execution and catalog access. Full Access is unnecessary by default. |
-| Antigravity (AGY) | Which Pro tiers are listed today? | Ask naturally after importing the skill or connecting the tool. |
-| Claude Code | Group Plus prices by currency | Ask naturally once the skill is loaded. Approve the command as needed. |
-| Cursor / Cherry Studio | Compare current offers with list_offers | Connect a local stdio tool. |
+**MCP JSON**
 
-## MCP in three steps
+Merge this entry into a client that supports `mcpServers`. Keep existing entries. For hosts that cannot launch a command shim, use `node` with the absolute path to `bin/mt.mjs` followed by `mcp` as separate arguments.
 
-1. Run the help command in your host environment to locate the executable.
-2. Merge this entry into clients using mcpServers, or enter command and args in the corresponding fields. Use an absolute executable path if needed.
-
-~~~json
+```json
 {
   "mcpServers": {
     "meet-tomorrow-ai": {
       "command": "meet-tomorrow-prices",
-      "args": ["mcp"]
+      "args": [
+        "mcp"
+      ]
     }
   }
 }
-~~~
+```
 
-3. Reload and inspect the tool list. Expect only <code>list_offers</code>. Pass <code>{}</code> for all offers or <code>{"plan":"plus","pay":"alipay"}</code> to narrow a lookup.
+Reload your client. Expect only `list_offers`. Try `{"plan":"pro-5x","pay":"alipay"}` to see an available match.
 
-## Privacy by design
+## Supported AI clients
 
-~~~text
-Skill / MCP host → local process (memory) → HTTPS GET → public Meet Tomorrow AI catalog
-                 ← prices and status only ← projection ← public response
-~~~
+Use a client version that can run a local stdio process. Availability depends on your host and workspace permissions.
 
-No clipboard reads or local lookup history. The service sees network metadata and hosts may retain tool output. Keep account information out of prompts. Read the [security notes](SECURITY.md).
+| Client | Connection |
+| --- | --- |
+| Codex | Register the command and argument in MCP settings or import the Skill. |
+| Claude Code | Add a local stdio server or load the project Skill. |
+| Cursor | Merge the entry into MCP settings. |
+| Antigravity | Add a local MCP server where available. |
+| Windsurf | Enter the command and argument in the MCP configuration. |
+| OpenCode | Use a local entry under `mcp` with `"command": ["meet-tomorrow-prices", "mcp"]` and `"type": "local"`. |
+| Cherry Studio | Select stdio, then enter the command and argument separately. |
+
+For Skill hosts, copy [the Skill folder](https://github.com/alicehore91-glitch/meet-tomorrow-ai/tree/main/skills/meet-tomorrow-ai) into the host's skills directory and reload. Keep the CLI on the host's PATH.
+
+## Four advantages of the wider service
+
+The following options belong to the [Meet Tomorrow AI website](https://meettomorrowai.com/en/). The public tool only compares listings.
+
+1. **Free pre-check.** The site estimates about 10 seconds for a check. Timing and eligibility vary.
+2. **Prorated Pro upgrades.** Eligible monthly plans may receive credit for unused days toward Pro 5x, 20x or 50x. Review the actual credit and balance in your quote. Store billing and annual plans have different rules.
+3. **Local comparison, no secrets in AI chat.** Price lookups use public HTTPS requests. Separate account verification requires your consent and sends verification data over HTTPS to Meet Tomorrow AI. Keep private data out of prompts.
+4. **Automated refunds and 24/7 assistance.** Eligible cases can be processed automatically. Check the order for applicable fees and review requirements. The automated advisor is available around the clock. Human response times vary.
 
 ## FAQ
 
-**Are prices locked?** These are indicative Meet Tomorrow AI listings. This project is independent of OpenAI. Compare like currencies and use observedAt for the lookup time in milliseconds.
+**Is the price locked?** No. Check the lookup time and compare amounts in the same currency. Refresh before making a decision.
 
-**Why are rows missing?** If partial is true, flag incomplete data and try again later. An empty list means no matches. Never infer missing amounts.
+**What if a plan is missing?** An empty list means no matches were returned. If `partial` is true, report incomplete coverage. Never estimate a missing price.
 
-**Can I use it offline?** npm test and tool discovery work offline. Current offers require network access. Account checks and payments are outside this edition.
+**Does this store my lookups?** The tool keeps results in memory and writes no lookup history. The catalog sees request metadata and your host may retain output. No login, clipboard access or API key is needed.
 
-[MIT license](LICENSE)
+**How do I verify the client?** Run `npm test --offline --ignore-scripts` in the repository. Inspect the single tool on [Glama](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai) and compare it with your local tool list.
+
+<a id="zh-cn"></a>
+
+## 中文说明
+
+**在编辑器里对比 ChatGPT Plus 和 Pro 套餐。** CLI、MCP 和 Agent Skill 查询同一份遇见明天 AI 公开目录，按币种、支付方式和查询时间展示参考价。遇见明天 AI 是独立服务，报价来自本站。公开工具只查价，不能检测账号、锁价、下单、付款或退款。
+
+> 今天有哪些 Pro 档位？按币种分组，注明查询时间，缺少的渠道请单独标出。
+
+### 快速安装与客户端
+
+安装 Node.js 20 或更高版本，在审核过的[公开仓库](https://github.com/alicehore91-glitch/meet-tomorrow-ai)根目录执行上方对应系统的命令，保留源码目录。也可直接运行 `node bin/mt.mjs prices --json`。查询需要联网，帮助与工具发现可离线运行。
+
+Codex 和 Claude Code 可使用 Skill 或本机 MCP。Cursor、Antigravity、Windsurf、OpenCode 和 Cherry Studio 可在支持本机 stdio 的版本里配置。按上表适配宿主格式，重载后应只看到 `list_offers`。Skill 用户将 [meet-tomorrow-ai 文件夹](https://github.com/alicehore91-glitch/meet-tomorrow-ai/tree/main/skills/meet-tomorrow-ai) 复制到宿主技能目录，确保能找到命令。
+
+### 官网四项服务
+
+以下服务由[遇见明天 AI 官网](https://meettomorrowai.com/)提供，公开查价工具不执行这些操作。
+
+1. **免费体检**。官网预计约 10 秒，实际用时和资格以核验结果为准。
+2. **按剩余天数补差升级**。符合条件的月付订阅可按剩余天数抵扣，升级到可选的 Pro 5x、20x 或 50x。请核对实时报价中的抵扣与应补金额，商店订阅和年付规则不同。
+3. **本机查价，聊天里无需提供秘密信息**。查价只访问公开 HTTPS 接口。官网另行核验账号时，须经本人同意，核验资料会通过 HTTPS 发往遇见明天 AI。请勿在聊天中提供任何登录资料。
+4. **自动退款与 7×24 支持**。符合条件的订单可自动退款，费用和审核条件以原单为准。智能客服全天在线，人工响应时间可能不同。
+
+### 常见问题
+
+**怎样查全部档位？** 向 `list_offers` 传 `{}`。只看指定渠道可传 `{"plan":"plus","pay":"alipay"}`。仅比较同币种金额，查询时刻见 `observedAt`，结果不锁价。
+
+**查不到的价格怎么处理？** 空列表表示本次没有匹配结果。`partial: true` 表示资料不完整，请稍后重查，不自行补价。
+
+**会保存历史吗？** 工具不写入查询历史，不要求登录、剪贴板权限或密钥。网站会接收网络请求元数据，宿主可能保存输出。可运行上方离线测试并对照 [Glama 工具清单](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai)。

@@ -25,14 +25,14 @@ test('CLI help and stdio discovery work before any network call',()=>{
   assert.equal(out[1].result.tools[0].annotations.readOnlyHint,true)
 })
 
-function example(change={}) {
+function example(change={},plan='plus',enabled=true) {
   const seen=[]
-  const items=[{method:'alipay',selectable:true},{method:'bep20',selectable:true}]
+  const items=[{method:'alipay',selectable:enabled},{method:'bep20',selectable:true}]
   const amountMinor=new Date().getUTCFullYear()
   const read=reader('mcp',async (url,init)=>{
     seen.push([url,init])
-    const boot={promo:null,catalog:[{id:'plus',family:'chatgpt',listed:true}],offers:{plus:{items}}}
-    const prices=items.map(({method},i)=>({amountMinor,method,planId:'plus',available:true,
+    const boot={promo:null,catalog:[{id:plan,family:'chatgpt',listed:true}],offers:{[plan]:{items}}}
+    const prices=items.map(({method},i)=>({amountMinor,method,planId:plan,available:items[i].selectable,
       minorUnitExponent:2,currency:i?'USDT':'CNY',network:i?'bep20':null,locked:false,
       requiresOwnerQuote:true,purpose:'display-only',promoCode:null,extra:'omit',...change}))
     return {ok:true,json:()=>seen.length===1?boot:{items,prices}}
@@ -83,4 +83,12 @@ test('invalid filters do no I/O and upstream errors stay local',async()=>{
   assert.equal(seen.length,0)
   const error=await query({},async()=>{throw Error('private details')})
   assert.deepEqual(error,{ok:false,error:'Catalog unavailable'})
+})
+
+test('Pro 50x matches the selected live payment channels',async()=>{
+  const plan='pro-50x'
+  for(const enabled of [true,false]) {
+    const result=await query({plan},example({},plan,enabled).read)
+    assert.deepEqual(result.offers.map(o=>o.pay),enabled?['alipay','usdt']:['usdt'])
+  }
 })
