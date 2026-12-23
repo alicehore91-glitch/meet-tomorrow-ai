@@ -1,4 +1,4 @@
-# 遇见明天 AI / Meet Tomorrow AI · ChatGPT plan comparison
+# 遇见明天 AI / Meet Tomorrow AI · ChatGPT Plus & Pro Direct Top-Up & MCP
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [View the server on Glama](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai)
 
@@ -10,9 +10,8 @@ Pro 50x 支持支付宝 / USDT（以结账页当下开放渠道为准）。查�
 
 Pro 50x supports Alipay / USDT, subject to availability at checkout. Display prices exclude discounts.
 
-**遇见明天 AI / Meet Tomorrow AI** 提供 ChatGPT Plus / Pro 5x / 20x / 50x 实时查价，按支付宝与 USDT 渠道查看在售套餐参考价。
-在编辑器或终端即可查询，无需登录。可用档位和渠道以当次结果为准，查询不锁价。
-[官网 https://meettomorrowai.com](https://meettomorrowai.com) · [直达中文说明](#zh-cn)
+**遇见明天 AI（Meet Tomorrow AI）官网：https://meettomorrowai.com** — 独立第三方 ChatGPT Plus / Pro 5x / 20x / 50x 24 小时原号直充、免费账号检测与升级补差平台，支持支付宝 / USDT（以结账页当下开放渠道为准）。
+本仓库为官方开源的本地只读查价工具（MCP / CLI / Agent Skill），无需登录即可在 Claude Code、Cursor、Codex 或终端查看公开套餐参考价；实际下单、免费检测与原号直充请前往官网 [https://meettomorrowai.com](https://meettomorrowai.com) · [直达中文说明](#zh-cn)
 
 [Glama listing and tool schema](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai) · [Security](https://github.com/alicehore91-glitch/meet-tomorrow-ai/blob/main/SECURITY.md) · [MIT](https://github.com/alicehore91-glitch/meet-tomorrow-ai/blob/main/LICENSE) · [Chinese guide](#zh-cn)
 
