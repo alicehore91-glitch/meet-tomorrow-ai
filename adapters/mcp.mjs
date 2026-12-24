@@ -1,7 +1,8 @@
 import {createInterface} from 'node:readline'
+import {currentVersion} from '../core/release.mjs'
 import {plans,query} from '../core/flows.mjs'
 
-const pkg={name:'meet-tomorrow-ai',version:'0.1.0'}
+const pkg={name:'meet-tomorrow-ai',version:currentVersion}
 const tools=[{
   name:'list_offers',description:'Compare public Meet Tomorrow AI display prices. No account required.',
   annotations:{readOnlyHint:true,destructiveHint:false,idempotentHint:true,openWorldHint:true},

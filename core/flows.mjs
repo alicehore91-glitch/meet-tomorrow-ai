@@ -1,3 +1,5 @@
+import {currentVersion} from './release.mjs'
+
 export const plans = ['plus','pro-5x','pro-20x','pro-50x']
 const PLAN_LABELS = Object.freeze({
   plus: 'ChatGPT Plus',
@@ -50,7 +52,7 @@ export function reader(channel,request=fetch) {
   async function call(path) {
     const response=await request('https://meettomorrowai.com/api/v1'+path,{
       method:'GET',redirect:'error',credentials:'omit',signal:AbortSignal.timeout(10000),
-      headers:{Accept:'application/json','X-MT-Client':'meet-tomorrow-ai/0.1.0','X-MT-Channel':channel}
+      headers:{Accept:'application/json','X-MT-Client':'meet-tomorrow-ai/'+currentVersion,'X-MT-Channel':channel}
     })
     requireThat(response.ok)
     return response.json()
@@ -58,31 +60,31 @@ export function reader(channel,request=fetch) {
   return async function listOffers({plan,pay}) {
     const boot=await call('/mt/storefront-bootstrap')
     requireThat(boot.promo===ref && Array.isArray(boot.catalog))
-    const offers=[]
+    const offers=[],channels=[]
     let partial=false
     for(const p of plans) {
       if(plan && p!==plan || !boot.catalog.some(c=>c.id===p && c.listed===true && c.family==='chatgpt')) continue
-      const rows=boot.offers?.[p]?.items
-      if(!Array.isArray(rows)) {partial=true;continue}
       let methods
       try { methods=await call('/payment-methods?productId='+p+'&prices=1') }
-      catch(e) {
-        partial=true
-        continue
-      }
+      catch { partial=true }
+      // The live method list may differ from the earlier storefront snapshot.
       for(const m of ['alipay','usdt']) {
         if(pay && pay!==m) continue
-        const index=rows.findIndex(item=>item.method===method(m) && item.selectable===true)
-        if(index<0) continue
-        const item=methods.items?.[index]
-        if(item?.method!==method(m) || item.selectable!==true) {partial=true;continue}
+        const key=method(m)
+        const item=Array.isArray(methods?.items) && methods.items.find(row=>row?.method===key)
+        const known=typeof item?.selectable==='boolean'
+        const enabled=item?.selectable===true
+        channels.push({plan:p,method:key,known,enabled})
+        if(!known) partial=true
+        if(!enabled) continue
         try {
-          const price=displayPrice(methods.prices[index],p,m,ref)
+          const raw=methods.prices.find(row=>row?.method===key)
+          const price=displayPrice(raw,p,m,ref)
           offers.push({plan:p,pay:m,price,locked:false})
         } catch { partial=true }
       }
     }
-    return {observedAt:Date.now(),offers,partial}
+    return {observedAt:Date.now(),offers,channels,partial}
   }
 }
 

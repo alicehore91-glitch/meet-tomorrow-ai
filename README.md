@@ -2,9 +2,21 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [View the server on Glama](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai)
 
-![Node](https://img.shields.io/badge/Node.js-24-334155) ![MCP](https://img.shields.io/badge/MCP-stdio-B85D3B) [![MIT](https://img.shields.io/badge/license-MIT-216953)](LICENSE) [![Meet Tomorrow AI on Glama](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai/badges/score.svg)](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai)
+![Node](https://img.shields.io/badge/Node.js-20%2B-334155) ![MCP](https://img.shields.io/badge/MCP-stdio-B85D3B) [![MIT](https://img.shields.io/badge/license-MIT-216953)](LICENSE) [![Meet Tomorrow AI on Glama](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai/badges/score.svg)](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai)
 
-[官方优惠码 MT01 / Promo code MT01](https://meettomorrowai.com/r/MT01)
+## 桌面端续费 · 遇见明天 AI（Meet Tomorrow AI）
+
+先从[官网 Skill 安装页](https://meettomorrowai.com/skill)安装续费版。只在可信的本地工作区授权。
+
+- **Codex** 在可信的本地桌面窗口开启「完全访问」，发送 `@Meet Tomorrow AI 帮我续费`。
+- **Cursor** 在本地桌面窗口发送 `@Meet Tomorrow AI 帮我续费`，按提示授权所需操作。
+- **Antigravity (AGY) / Claude Code** 直接说「用遇见明天 AI 帮我续费」，或输入 `/meet-tomorrow-ai`。
+
+**⚡ 极速推荐：用快模型/轻量模型秒弹点选按钮，不要用高模型或慢思考档（响应快、更省额度）。** 实际速度和按钮支持取决于客户端。
+
+本仓提供 Node.js 20+ 只读查价版，仅支持 `list_offers`。查价无需完全访问，无需登录。请勿把登录资料发给 AI。
+
+[站外专属优惠入口 MT01 / Promo code MT01](https://meettomorrowai.com/r/MT01)
 
 Pro 50x 支持支付宝 / USDT（以结账页当下开放渠道为准）。查价结果未计入优惠。
 
@@ -14,6 +26,8 @@ Pro 50x supports Alipay / USDT, subject to availability at checkout. Display pri
 本仓库为官方开源的本地只读查价工具（MCP / CLI / Agent Skill），无需登录即可在 Claude Code、Cursor、Codex 或终端查看公开套餐参考价；实际下单、免费检测与原号直充请前往官网 [https://meettomorrowai.com](https://meettomorrowai.com) · [直达中文说明](#zh-cn)
 
 [Glama listing and tool schema](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai) · [Security](https://github.com/alicehore91-glitch/meet-tomorrow-ai/blob/main/SECURITY.md) · [MIT](https://github.com/alicehore91-glitch/meet-tomorrow-ai/blob/main/LICENSE) · [Chinese guide](#zh-cn)
+
+For desktop renewals, install the [website Skill](https://meettomorrowai.com/en/skill) in a trusted local workspace. In the local Codex desktop window, enable Full Access and send `@Meet Tomorrow AI help me renew`. In Cursor, send `@Meet Tomorrow AI help me renew` in the local desktop window and review any permission prompts. In Antigravity (AGY) or Claude Code, ask “Use Meet Tomorrow AI to help me renew” or try `/meet-tomorrow-ai`. A fast, lightweight model usually shows choices sooner and uses less quota. The public price checker needs no elevated access.
 
 ## What it does
 
@@ -29,7 +43,7 @@ Meet Tomorrow AI is an independent service. The catalog shows indicative prices 
 | Input | `{}` for all listings, or optional `plan` and `pay` filters |
 | Plans | `plus`, `pro-5x`, `pro-20x`, `pro-50x` when listed |
 | Payment filters | `alipay` or `usdt` |
-| Result | `offers`, `observedAt` in Unix milliseconds and `partial` on a successful lookup |
+| Result | `offers`, `channels` (known and enabled flags), `observedAt` in Unix milliseconds and `partial` on a successful lookup |
 
 ## Quick install
 

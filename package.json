@@ -1,6 +1,6 @@
 {
   "name": "@alicehore91-glitch/meet-tomorrow-ai",
-  "version": "0.1.0",
+  "version": "0.2.4",
   "description": "Compare public ChatGPT plan prices from Meet Tomorrow AI via read-only stdio tools.",
   "mcpName": "io.github.alicehore91-glitch/meet-tomorrow-ai",
   "homepage": "https://meettomorrowai.com/skill",
