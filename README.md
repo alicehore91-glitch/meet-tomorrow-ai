@@ -1,8 +1,22 @@
 # 遇见明天 AI / Meet Tomorrow AI · ChatGPT Plus & Pro Direct Top-Up & MCP
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [View the server on Glama](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai)
+[English](README.md) · [简体中文](README.zh-CN.md) · [📺 39s 官方实操视频 / Watch 39s Walkthrough](https://youtu.be/48QeAryF-6o) · [YouTube @MeetTomorrowAIOfficial](https://www.youtube.com/@MeetTomorrowAIOfficial) · [View the server on Glama](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai)
 
-![Node](https://img.shields.io/badge/Node.js-20%2B-334155) ![MCP](https://img.shields.io/badge/MCP-stdio-B85D3B) [![MIT](https://img.shields.io/badge/license-MIT-216953)](LICENSE) [![Meet Tomorrow AI on Glama](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai/badges/score.svg)](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai)
+![Node](https://img.shields.io/badge/Node.js-20%2B-334155) ![MCP](https://img.shields.io/badge/MCP-stdio-B85D3B) [![MIT](https://img.shields.io/badge/license-MIT-216953)](LICENSE) [![Meet Tomorrow AI on Glama](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai/badges/score.svg)](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai) [![YouTube 39s Walkthrough](https://img.shields.io/badge/YouTube-39s%20Walkthrough-C83E2B?logo=youtube&logoColor=white)](https://youtu.be/48QeAryF-6o)
+
+## 📺 39 秒官方实操视频演示（YouTube 高清版） / 39s Official Video Walkthrough
+
+不想看长文？39 秒完整看懂 **遇见明天 AI（Meet Tomorrow AI）** ChatGPT Plus / Pro **0 密码原号直充全流程**（支持支付宝 / USDT，以结账页当下开放渠道为准；片尾含官方专属优惠码 `MT01`）。
+
+Prefer a quick visual overview? Watch the 39-second HD walkthrough of **Meet Tomorrow AI**'s password-free direct top-up flow for ChatGPT Plus & Pro (promo code `MT01` shown at the end).
+
+<a href="https://youtu.be/48QeAryF-6o" target="_blank" rel="noopener noreferrer">
+  <img src="https://i.ytimg.com/vi/48QeAryF-6o/maxresdefault.jpg" alt="遇见明天 AI / Meet Tomorrow AI — ChatGPT Plus / Pro 原号 3 分钟安全直充全流程（39 秒 YouTube 高清演示）" width="520" />
+</a>
+
+- ▶ **观看 EP01（39 秒高清实操）/ Watch EP01 (39s HD)**：[https://youtu.be/48QeAryF-6o](https://youtu.be/48QeAryF-6o)
+- 🎬 **官方 YouTube 频道 / Official Channel**：[@MeetTomorrowAIOfficial](https://www.youtube.com/@MeetTomorrowAIOfficial)
+- 🎟️ **片尾同款优惠入口 / Promo Entry**：[MT01 · meettomorrowai.com/r/MT01](https://meettomorrowai.com/r/MT01)
 
 ## 桌面端续费 · 遇见明天 AI（Meet Tomorrow AI）
 
@@ -126,6 +140,8 @@ The following options belong to the [Meet Tomorrow AI website](https://meettomor
 ## 中文说明
 
 **在编辑器里对比 ChatGPT Plus 和 Pro 套餐。** CLI、MCP 和 Agent Skill 查询同一份遇见明天 AI 公开目录，按币种、支付方式和查询时间展示参考价。遇见明天 AI 是独立服务，报价来自本站。公开工具只查价，不能检测账号、锁价、下单、付款或退款。
+
+📺 **39 秒官方实操演示**：[ChatGPT Plus / Pro 原号安全直充全流程（YouTube）](https://youtu.be/48QeAryF-6o) · 官方频道 [@MeetTomorrowAIOfficial](https://www.youtube.com/@MeetTomorrowAIOfficial)
 
 > 今天有哪些 Pro 档位？按币种分组，注明查询时间，缺少的渠道请单独标出。
 
