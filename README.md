@@ -1,20 +1,21 @@
-# 遇见明天 AI / Meet Tomorrow AI · ChatGPT Plus & Pro Direct Top-Up & MCP
+# 遇见明天AI（遇见明天 AI · Meet Tomorrow AI）· ChatGPT Plus / Pro 免密原号直充 · GPT 订阅体检与升级 Skill / MCP
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [📺 39s 官方实操视频 / Watch 39s Walkthrough](https://youtu.be/48QeAryF-6o) · [YouTube @MeetTomorrowAIOfficial](https://www.youtube.com/@MeetTomorrowAIOfficial) · [View the server on Glama](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai)
+[English](README.md) · [简体中文](README.zh-CN.md) · [📺 EP01 39s 演示](https://youtu.be/48QeAryF-6o) · [📺 EP05 绑卡避坑](https://youtu.be/gioYPro3MM8) · [YouTube @MeetTomorrowAIOfficial](https://www.youtube.com/@MeetTomorrowAIOfficial) · [View the server on Glama](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai)
 
 ![Node](https://img.shields.io/badge/Node.js-20%2B-334155) ![MCP](https://img.shields.io/badge/MCP-stdio-B85D3B) [![MIT](https://img.shields.io/badge/license-MIT-216953)](LICENSE) [![Meet Tomorrow AI on Glama](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai/badges/score.svg)](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai) [![YouTube 39s Walkthrough](https://img.shields.io/badge/YouTube-39s%20Walkthrough-C83E2B?logo=youtube&logoColor=white)](https://youtu.be/48QeAryF-6o)
 
-## 📺 39 秒官方实操视频演示（YouTube 高清版） / 39s Official Video Walkthrough
+## 📺 官方实操视频演示（EP01 & EP05）/ Official Video Walkthroughs
 
-不想看长文？39 秒完整看懂 **遇见明天 AI（Meet Tomorrow AI）** ChatGPT Plus / Pro **0 密码原号直充全流程**（支持支付宝 / USDT，以结账页当下开放渠道为准；片尾含官方专属优惠码 `MT01`）。
+不想看长文？先看 **遇见明天AI（遇见明天 AI · Meet Tomorrow AI）** ChatGPT Plus / Pro **原号免密直充**全流程与绑卡被拒避坑（适合搜索 **ChatGPT代充 / GPT代充** 与 **按剩余天数补差升级** 的用户；支持支付宝 / USDT，以结账页当下开放渠道为准；优惠码 `MT01` 自动激活折后价，最终应付金额以官网结账页实时锁定价为准）。
 
-Prefer a quick visual overview? Watch the 39-second HD walkthrough of **Meet Tomorrow AI**'s password-free direct top-up flow for ChatGPT Plus & Pro (promo code `MT01` shown at the end).
+Prefer a quick visual overview? Watch **Meet Tomorrow AI**'s password-free direct top-up walkthroughs for ChatGPT Plus & Pro (promo code `MT01` activates discounted pricing automatically).
 
 <a href="https://youtu.be/48QeAryF-6o" target="_blank" rel="noopener noreferrer">
-  <img src="https://i.ytimg.com/vi/48QeAryF-6o/maxresdefault.jpg" alt="遇见明天 AI / Meet Tomorrow AI — ChatGPT Plus / Pro 原号 3 分钟安全直充全流程（39 秒 YouTube 高清演示）" width="520" />
+  <img src="https://i.ytimg.com/vi/48QeAryF-6o/maxresdefault.jpg" alt="遇见明天AI（遇见明天 AI · Meet Tomorrow AI）— ChatGPT Plus / Pro 原号 3 分钟安全直充全流程（39 秒 YouTube 高清演示）" width="520" />
 </a>
 
 - ▶ **观看 EP01（39 秒高清实操）/ Watch EP01 (39s HD)**：[https://youtu.be/48QeAryF-6o](https://youtu.be/48QeAryF-6o)
+- ▶ **观看 EP05（绑卡被拒避坑）/ Watch EP05 (Card Declined Fix)**：[https://youtu.be/gioYPro3MM8](https://youtu.be/gioYPro3MM8)
 - 🎬 **官方 YouTube 频道 / Official Channel**：[@MeetTomorrowAIOfficial](https://www.youtube.com/@MeetTomorrowAIOfficial)
 - 🎟️ **片尾同款优惠入口 / Promo Entry**：[MT01 · meettomorrowai.com/r/MT01](https://meettomorrowai.com/r/MT01)
 
@@ -36,8 +37,8 @@ Pro 50x 支持支付宝 / USDT（以结账页当下开放渠道为准）。查�
 
 Pro 50x supports Alipay / USDT, subject to availability at checkout. Display prices exclude discounts.
 
-**遇见明天 AI（Meet Tomorrow AI）官网：https://meettomorrowai.com** — 独立第三方 ChatGPT Plus / Pro 5x / 20x / 50x 24 小时原号直充、免费账号检测与升级补差平台，支持支付宝 / USDT（以结账页当下开放渠道为准）。
-本仓库为官方开源的本地只读查价工具（MCP / CLI / Agent Skill），无需登录即可在 Claude Code、Cursor、Codex 或终端查看公开套餐参考价；实际下单、免费检测与原号直充请前往官网 [https://meettomorrowai.com](https://meettomorrowai.com) · [直达中文说明](#zh-cn)
+**遇见明天AI（遇见明天 AI · Meet Tomorrow AI）官方优惠入口：[https://meettomorrowai.com/r/MT01](https://meettomorrowai.com/r/MT01)** — 独立第三方 ChatGPT Plus / Pro 5x / 20x / 50x 原号免密自动直充、10 秒免费账号体检与按剩余天数补差升级平台（支持支付宝 / USDT BEP20，以结账页当下开放渠道为准）。
+本仓库为官方开源的本地只读查价工具（MCP / CLI / Agent Skill），无需登录即可在 Claude Code、Cursor、Codex、Antigravity 或终端对比 ChatGPT代充 / GPT代充公开套餐参考价；实际下单、免费检测与原号直充请前往 [https://meettomorrowai.com/r/MT01](https://meettomorrowai.com/r/MT01) · [直达中文说明](#zh-cn)
 
 [Glama listing and tool schema](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai) · [Security](https://github.com/alicehore91-glitch/meet-tomorrow-ai/blob/main/SECURITY.md) · [MIT](https://github.com/alicehore91-glitch/meet-tomorrow-ai/blob/main/LICENSE) · [Chinese guide](#zh-cn)
 
