@@ -21,7 +21,7 @@ Prefer a quick visual overview? Watch **Meet Tomorrow AI**'s password-free direc
 
 ## 桌面端续费 · 遇见明天 AI（Meet Tomorrow AI）
 
-先从[官网 Skill 安装页](https://meettomorrowai.com/skill)安装续费版。只在可信的本地工作区授权。
+**想体验最酷的充值方式？** 在 AI 桌面端说一句话就能开始续费。先从[官网 Skill 安装页](https://meettomorrowai.com/skill)安装续费版。只在可信的本地工作区授权。
 
 - **Codex** 在可信的本地桌面窗口开启「完全访问」，发送 `@Meet Tomorrow AI 帮我续费`。
 - **Cursor** 在本地桌面窗口发送 `@Meet Tomorrow AI 帮我续费`，按提示授权所需操作。
@@ -42,7 +42,7 @@ Pro 50x supports Alipay / USDT, subject to availability at checkout. Display pri
 
 [Glama listing and tool schema](https://glama.ai/mcp/servers/alicehore91-glitch/meet-tomorrow-ai) · [Security](https://github.com/alicehore91-glitch/meet-tomorrow-ai/blob/main/SECURITY.md) · [MIT](https://github.com/alicehore91-glitch/meet-tomorrow-ai/blob/main/LICENSE) · [Chinese guide](#zh-cn)
 
-For desktop renewals, install the [website Skill](https://meettomorrowai.com/en/skill) in a trusted local workspace. In the local Codex desktop window, enable Full Access and send `@Meet Tomorrow AI help me renew`. In Cursor, send `@Meet Tomorrow AI help me renew` in the local desktop window and review any permission prompts. In Antigravity (AGY) or Claude Code, ask “Use Meet Tomorrow AI to help me renew” or try `/meet-tomorrow-ai`. A fast, lightweight model usually shows choices sooner and uses less quota. The public price checker needs no elevated access.
+**Want to try the coolest way to top up?** Start a renewal with one sentence in your desktop AI app. Install the [website Skill](https://meettomorrowai.com/en/skill) in a trusted local workspace. In the local Codex desktop window, enable Full Access and send `@Meet Tomorrow AI help me renew`. In Cursor, send `@Meet Tomorrow AI help me renew` in the local desktop window and review any permission prompts. In Antigravity (AGY) or Claude Code, ask “Use Meet Tomorrow AI to help me renew” or try `/meet-tomorrow-ai`. A fast, lightweight model usually shows choices sooner and uses less quota. The public price checker needs no elevated access.
 
 ## What it does
 
