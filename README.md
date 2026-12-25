@@ -18,6 +18,7 @@ Prefer a quick visual overview? Watch **Meet Tomorrow AI**'s password-free direc
 - ▶ **观看 EP05（绑卡被拒避坑）/ Watch EP05 (Card Declined Fix)**：[https://youtu.be/gioYPro3MM8](https://youtu.be/gioYPro3MM8)
 - 🎬 **官方 YouTube 频道 / Official Channel**：[@MeetTomorrowAIOfficial](https://www.youtube.com/@MeetTomorrowAIOfficial)
 - 🎟️ **片尾同款优惠入口 / Promo Entry**：[MT01 · meettomorrowai.com/r/MT01](https://meettomorrowai.com/r/MT01)
+- **[⚡ 10 秒测测你的 ChatGPT 最优档位与升级补差计算器 / 10s ChatGPT Tier & Prorated Upgrade Calculator →](https://alicehore91-glitch.github.io/meet-tomorrow-ai-guides/calculator.html)**
 
 ## 桌面端续费 · 遇见明天 AI（Meet Tomorrow AI）
 
